@@ -1,5 +1,13 @@
 # 04. 错误处理
 
+## 目录
+
+- 4.1 error 处理
+- 4.2 panic 处理
+- 4.3 recover 处理
+- 4.4 其他错误处理规范
+- 4.5 程序错误 vs 逻辑错误
+
 阅读 https://go.dev/doc/effective_go#errors 学习 Go 错误处理机制的设计。
 
 ## 4.1 error 处理
