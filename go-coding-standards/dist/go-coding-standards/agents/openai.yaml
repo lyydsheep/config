@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Coding Standards"
+  short_description: "Apply project-aware Go coding standards"
+  default_prompt: "Use $go-coding-standards to review this Go change and cite applicable rule IDs."
